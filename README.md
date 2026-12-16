@@ -1,0 +1,102 @@
+# Agent Team Skills
+
+Production-tested, open-source [Agent Skills](https://agentskills.io) for engineering, QA, release, incident response, and SEO/GEO workflows. Works out of the box with **Claude Code**, **OpenAI Codex**, **Gemini CLI**, **Cursor**, and any agent compatible with the `SKILL.md` specification.
+
+Built and maintained by the [Otdano](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) engineering team.
+
+## Quick Install
+
+Install the full pack via [`skills.sh`](https://skills.sh):
+
+```bash
+npx skills add zorizavod/agent-team-skills
+```
+
+List available skills before installing:
+
+```bash
+npx skills add zorizavod/agent-team-skills --list
+```
+
+Install a single skill for a specific CLI agent:
+
+```bash
+# Claude Code
+npx skills add zorizavod/agent-team-skills -s code-review-gate -a claude-code
+
+# OpenAI Codex
+npx skills add zorizavod/agent-team-skills -s release-preflight -a codex
+
+# Gemini CLI
+npx skills add zorizavod/agent-team-skills -s prod-5xx-triage -a gemini-cli
+```
+
+## Included Skills
+
+| Skill | Purpose | Typical Trigger |
+| --- | --- | --- |
+| [`code-review-gate`](skills/code-review-gate/SKILL.md) | Strict PR code review and acceptance gate with severity rubric (P0–P3), diff hygiene, security/migration checks, and verdict template. | Reviewing a PR, auditing a diff before merge, or enforcing release quality gates. |
+| [`release-preflight`](skills/release-preflight/SKILL.md) | Pre-release verification checklist covering build/test reproducibility, DB migrations, rollback readiness, and structured changelog generation. | Cutting a release tag, merging a release branch, or drafting release notes. |
+| [`prod-5xx-triage`](skills/prod-5xx-triage/SKILL.md) | Fast production 5xx incident triage: stabilize-first decision tree (rollback vs. mitigate), log/trace correlation, blast-radius scoping, and post-incident handoff. | Investigating HTTP 500/502/503/504 spikes or post-deploy regressions in production. |
+| [`ru-seo-geo-audit`](skills/ru-seo-geo-audit/SKILL.md) | Technical SEO, Yandex/Google indexability, and GEO (`llms.txt`, structured data, AI-crawler access) audit for Russian-language websites. | Auditing landing pages, docs, or blogs for Yandex, Google, and LLM search visibility. |
+| [`telegram-bot-qa`](skills/telegram-bot-qa/SKILL.md) | Functional and regression QA for Telegram bots: commands, callback queries, inline keyboards, webhook/polling reliability, rate limits, and idempotency. | Testing a Telegram bot before release or verifying a fix after a regression. |
+
+## Repository Structure
+
+Each skill follows the [Agent Skills (`agentskills.io`)](https://agentskills.io) standard with validated YAML frontmatter and focused operational checklists:
+
+```text
+skills/
+├── code-review-gate/SKILL.md
+├── release-preflight/SKILL.md
+├── prod-5xx-triage/SKILL.md
+├── ru-seo-geo-audit/SKILL.md
+└── telegram-bot-qa/SKILL.md
+```
+
+## Related Tools & Resources
+
+- [Otdano CLI Documentation](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — connect local Claude Code, Codex, and Gemini CLI agents to a shared team workspace.
+- [AGENTS.md Generator](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh) — generate structured `AGENTS.md` project rules for your repository.
+- [AI Agents Cost Calculator](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh) — estimate monthly token and runtime spend across local and cloud agents.
+- [LLM & CLI Agents Matrix (RU)](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=skills_sh) — up-to-date pricing and availability reference for LLM models and CLI agents in Russia.
+- [Agent Team Templates](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh) — ready-to-use multi-agent workspace presets for development, QA, and operations.
+
+---
+
+## Русская версия (RU)
+
+**Agent Team Skills** — открытый MIT-набор из 5 прикладных навыков в стандарте [agentskills.io](https://agentskills.io) для командной разработки, релизов, разбора прод-инцидентов, SEO/GEO-аудита и QA Telegram-ботов. Совместим с **Claude Code**, **Codex** и **Gemini CLI**.
+
+### Установка
+
+```bash
+# Установить весь набор через skills.sh
+npx skills add zorizavod/agent-team-skills
+
+# Посмотреть список навыков без установки
+npx skills add zorizavod/agent-team-skills --list
+
+# Установить выбранный навык в проект для конкретного агента
+npx skills add zorizavod/agent-team-skills -s ru-seo-geo-audit -a claude-code
+```
+
+### Состав пакета
+
+1. **`code-review-gate`** — строгое ревью и приемка PR: классификация дефектов (`P0`–`P3`), проверка миграций, безопасности, контрактов API и четкий вердикт (`APPROVE` / `REQUEST_CHANGES`).
+2. **`release-preflight`** — предрелизный чек-лист: проверка сборки, тестов, обратимости миграций, переменных окружения, плана отката и генерация структурированного changelog.
+3. **`prod-5xx-triage`** — быстрый разбор `5xx` на проде: приоритет стабилизации (откат перед расследованием), локализация точки отказа, оценка радиуса поражения и передача в постмортем.
+4. **`ru-seo-geo-audit`** — аудит технического SEO (Яндекс + Google) и GEO (`llms.txt`, `robots.txt` для AI-краулеров, микроразметка, каноникалы, sitemap) для русскоязычных сайтов.
+5. **`telegram-bot-qa`** — проверка сценариев и регрессий Telegram-ботов: команды, FSM-состояния, `callback_data`, webhook/polling, идемпотентность, таймауты и лимиты Bot API.
+
+### Полезные инструменты от Otdano
+
+- [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — подключение локальных агентов Claude Code, Codex и Gemini CLI в общее рабочее пространство команды.
+- [Генератор AGENTS.md](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh) — быстрая сборка правил репозитория для ИИ-агентов.
+- [Калькулятор стоимости ИИ-агентов](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh) — расчет бюджета на локальных и облачных агентов.
+- [Матрица LLM и CLI-агентов в РФ](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=skills_sh) — сравнение доступности и цен моделей в рублях без VPN.
+- [Каталог шаблонов агентских команд](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh) — готовые конфигурации ролей для разработки, QA и операционки.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
