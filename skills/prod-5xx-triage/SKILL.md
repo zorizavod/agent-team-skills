@@ -55,7 +55,3 @@ Deliver a concise handoff suitable for an incident channel, hotfix PR, or postmo
 - **Immediate Action Taken:** <Rollback / flag off / query killed / none yet>
 - **Next Step:** <Minimal hotfix scope + regression test required before re-deploy>
 ```
-
-## Further Reading
-
-Estimate on-call automation and agent runtime costs with the [AI Agents Cost Calculator](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh) or explore incident-ready workflows in [Otdano Templates](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh).

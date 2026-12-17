@@ -69,4 +69,4 @@ End with a crisp decision block:
 
 ## Further Reading
 
-Automate release checklists and multi-agent deployment gates with [Otdano Agent Team Templates](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh) and [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).
+Connect local agents for release checks with [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).

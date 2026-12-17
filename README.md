@@ -56,11 +56,8 @@ skills/
 
 ## Related Tools & Resources
 
-- [Otdano CLI Documentation](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — connect local Claude Code, Codex, and Gemini CLI agents to a shared team workspace.
-- [AGENTS.md Generator](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh) — generate structured `AGENTS.md` project rules for your repository.
-- [AI Agents Cost Calculator](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh) — estimate monthly token and runtime spend across local and cloud agents.
+- [Otdano CLI Documentation](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — install Otdano and connect your computer to a team workspace.
 - [LLM & CLI Agents Matrix (RU)](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=skills_sh) — up-to-date pricing and availability reference for LLM models and CLI agents in Russia.
-- [Agent Team Templates](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh) — ready-to-use multi-agent workspace presets for development, QA, and operations.
 
 ---
 
@@ -91,11 +88,8 @@ npx skills add zorizavod/agent-team-skills -s ru-seo-geo-audit -a claude-code
 
 ### Полезные инструменты от Otdano
 
-- [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — подключение локальных агентов Claude Code, Codex и Gemini CLI в общее рабочее пространство команды.
-- [Генератор AGENTS.md](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh) — быстрая сборка правил репозитория для ИИ-агентов.
-- [Калькулятор стоимости ИИ-агентов](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh) — расчет бюджета на локальных и облачных агентов.
+- [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — как установить Otdano и подключить компьютер к рабочей области команды.
 - [Матрица LLM и CLI-агентов в РФ](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=skills_sh) — сравнение доступности и цен моделей в рублях без VPN.
-- [Каталог шаблонов агентских команд](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh) — готовые конфигурации ролей для разработки, QA и операционки.
 
 ## License
 
