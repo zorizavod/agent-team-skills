@@ -62,4 +62,4 @@ Verify every entry point and user state:
 
 ## Further Reading
 
-Build multi-agent QA and development pipelines using [Otdano Agent Team Templates](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh) and [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).
+Connect local QA and development agents with [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).

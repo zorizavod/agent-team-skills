@@ -70,4 +70,4 @@ If there are zero P0 and zero P1 findings, issue `APPROVE` (even if P2/P3 sugges
 
 ## Further Reading
 
-For repository-level agent review rules, generate a tailored `AGENTS.md` with the [Otdano AGENTS.md Generator](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh) or connect automated review agents via [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).
+Connect local code review agents with [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).
