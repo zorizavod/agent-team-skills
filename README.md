@@ -57,7 +57,10 @@ skills/
 ## Related Tools & Resources
 
 - [Otdano CLI Documentation](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — install Otdano and connect your computer to a team workspace.
+- [AGENTS.md Generator](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_en_agents_md) — generate structured `AGENTS.md` and `SKILL.md` rules for your repository without sign-up.
+- [AI Agents Cost Calculator](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_en_cost_calc) — compare monthly spend across local CLI agents, cloud runs, and foreign subscriptions.
 - [LLM & CLI Agents Matrix (RU)](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=skills_sh) — up-to-date pricing and availability reference for LLM models and CLI agents in Russia.
+- [Agent Team Templates](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_en_templates) — ready-to-use multi-agent presets and autopilots (example: [PR Code Review & QA](https://otdano.ru/templates/code-review-qa?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_en_code_review_qa)).
 
 ---
 
@@ -89,7 +92,10 @@ npx skills add zorizavod/agent-team-skills -s ru-seo-geo-audit -a claude-code
 ### Полезные инструменты от Otdano
 
 - [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — как установить Otdano и подключить компьютер к рабочей области команды.
+- [Генератор AGENTS.md](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_ru_agents_md) — сборка правил репозитория `AGENTS.md` и `SKILL.md` без регистрации.
+- [Калькулятор стоимости ИИ-агентов](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_ru_cost_calc) — расчет месячного бюджета на локальных и облачных агентов.
 - [Матрица LLM и CLI-агентов в РФ](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=skills_sh) — сравнение доступности и цен моделей в рублях без VPN.
+- [Каталог шаблонов команд ИИ-агентов](https://otdano.ru/templates?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_ru_templates) — готовые конфигурации ролей и автопилотов (пример: [ревью кода и QA](https://otdano.ru/templates/code-review-qa?utm_source=github&utm_medium=skills_sh&utm_campaign=tools5237&utm_content=readme_ru_code_review_qa)).
 
 ## License
 
