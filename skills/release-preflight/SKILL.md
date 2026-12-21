@@ -69,4 +69,5 @@ End with a crisp decision block:
 
 ## Further Reading
 
-Connect local agents for release checks with [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).
+- [Copyable release preflight & changelog recipe (sample change list, RU)](changelog-preflight-recipe.md) — dry-run example with a fictional release diff and handoff to the [`release-changelog-prep`](https://otdano.ru/templates/release-changelog-prep?utm_source=github&utm_medium=recipe&utm_campaign=otda5348_res_preflight) template in Otdano.
+- Connect local agents for release checks with [Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh).
