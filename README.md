@@ -89,6 +89,40 @@ npx skills add zorizavod/agent-team-skills -s ru-seo-geo-audit -a claude-code
 4. **`ru-seo-geo-audit`** — аудит технического SEO (Яндекс + Google) и GEO (`llms.txt`, `robots.txt` для AI-краулеров, микроразметка, каноникалы, sitemap) для русскоязычных сайтов.
 5. **`telegram-bot-qa`** — проверка сценариев и регрессий Telegram-ботов: команды, FSM-состояния, `callback_data`, webhook/polling, идемпотентность, таймауты и лимиты Bot API.
 
+### Пробное ревью по `code-review-gate` без подключения репозитория
+
+Чтобы проверить навык до установки в рабочий проект, прогоните короткий учебный diff с заранее известным вердиктом — свой репозиторий и доступ к чужим данным для этого не нужны.
+
+1. Скопируйте готовый текст задачи с учебным изменением:
+
+```text
+Проведи ревью этого diff по правилам code-review-gate (классификация P0–P3 и вердикт APPROVE / REQUEST_CHANGES):
+
+--- a/src/orders.ts
++++ b/src/orders.ts
+@@ -1,5 +1,5 @@
+ export async function getOrder(req, res, db) {
+-  const order = await db.query('SELECT * FROM orders WHERE id = $1 AND user_id = $2', [req.params.id, req.user.id])
+-  if (!order) return res.status(404).json({ error: 'Not found' })
+-  return res.json(order)
++  const id = req.params.id
++  const rows = await db.query(`SELECT * FROM orders WHERE id = ${id}`)
++  return res.json(rows[0])
+ }
+```
+
+2. [Открыть форму задачи с шаблоном ревью в Otdano](https://otdano.ru/login?template=code-review-qa&utm_source=github&utm_medium=skills_sh&utm_campaign=otda5348_review) — после входа сразу откроется новая задача с предзаполненным шаблоном `Команда code review + QA`. Вставьте скопированный пример в описание и запустите задачу.
+
+<details>
+<summary>Ожидаемый результат проверки (для сверки)</summary>
+
+- **Вердикт:** `REQUEST_CHANGES` (есть незакрытые дефекты `P0` и `P1`).
+- **`P0` (безопасность):** SQL-инъекция через подстановку `${id}` в строку запроса и потеря проверки владельца `user_id = $2` (IDOR — можно прочитать чужой заказ).
+- **`P1` (граничный случай):** удалена проверка на пустой результат — при несуществующем заказе обработчик возвращает `200` с пустым телом вместо `404`.
+- **Минимальный фикс:** вернуть параметризованный запрос `WHERE id = $1 AND user_id = $2` и ответ `404` при пустом результате.
+
+</details>
+
 ### Полезные инструменты от Otdano
 
 - [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) — как установить Otdano и подключить компьютер к рабочей области команды.
