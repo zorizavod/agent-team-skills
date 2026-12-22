@@ -2,6 +2,8 @@
 
 [Стартовый комплект для проекта](starter-kit/) — правила для агентов и примеры задач на русском языке.
 
+[Что проверить перед подключением компьютера](docs/security-checklist-local-cli.md)
+
 Production-tested, open-source [Agent Skills](https://agentskills.io) for engineering, QA, release, incident response, and SEO/GEO workflows. Works out of the box with **Claude Code**, **OpenAI Codex**, **Gemini CLI**, **Cursor**, and any agent compatible with the `SKILL.md` specification.
 
 Built and maintained by the [Otdano](https://otdano.ru/docs/cli?utm_source=github&utm_medium=skills_sh) engineering team.
